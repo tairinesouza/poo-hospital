@@ -1,0 +1,30 @@
+nome="joao Pedro"
+
+nome1=nome[5:11]
+
+print(nome1)
+
+if 'o'in nome:
+    print('ok!')
+
+listnome = nome.split()
+
+print(listnome[0])
+
+print (listnome[1])
+
+data = "11/10/2025"
+listdata = data.split('/')
+dia = listdata[0]
+print(dia)
+
+ano = listdata[2]
+print(ano)
+
+chamada = ", ".join(listnome)
+
+print(chamada)
+
+print(chamada.upper())
+
+print(chamada.lower())
